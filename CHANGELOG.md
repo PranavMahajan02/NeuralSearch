@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Security
+- Pillow 13.0.0 (from 11.3.0); removed from the audit allowlist.
+- moviepy removed: the fallback for videos PyAV cannot read calls ffmpeg directly, local files only.
+
 ## [1.0.0] - 2026-10-10
 
 The first release. It completes the remediation of all 38 findings from the initial audit

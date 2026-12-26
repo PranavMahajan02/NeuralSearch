@@ -89,7 +89,7 @@ def test_a_video_without_audio_has_no_transcript(monkeypatch):
     assert video.extract_video_text("silent.mp4") == ""
 
 
-def test_unreadable_container_falls_back_to_moviepy(monkeypatch):
+def test_unreadable_container_falls_back_to_ffmpeg(monkeypatch):
 
     import app.extractors.video_extract as video
 
@@ -100,6 +100,57 @@ def test_unreadable_container_falls_back_to_moviepy(monkeypatch):
     monkeypatch.setattr(video, "_via_wav", lambda path: "from the wav")
 
     assert video.extract_video_text("odd.mkv") == "from the wav"
+
+
+def _make_video(path, with_audio):
+
+    import subprocess
+
+    import imageio_ffmpeg
+
+    command = [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-f", "lavfi"]
+    command += ["-i", "color=c=red:s=64x64:d=1"]
+    if with_audio:
+        command += ["-f", "lavfi", "-i", "sine=frequency=440:duration=1", "-shortest"]
+    subprocess.run([*command, str(path)], check=True)
+
+
+def test_ffmpeg_fallback_exports_real_audio(monkeypatch, tmp_path):
+
+    import wave
+
+    import app.extractors.video_extract as video
+
+    clip = tmp_path / "clip with spaces.mkv"
+    _make_video(clip, with_audio=True)
+    seen = {}
+
+    def fake_transcribe(path):
+        with wave.open(path) as wav:
+            seen.update(rate=wav.getframerate(), channels=wav.getnchannels(), seconds=wav.getnframes() / 16000)
+        return "spoken words"
+
+    monkeypatch.setattr(video, "extract_audio_text", fake_transcribe)
+
+    assert video._via_wav(str(clip)) == "spoken words"
+    assert (seen["rate"], seen["channels"]) == (16000, 1)
+    assert seen["seconds"] == pytest.approx(1.0, abs=0.1)
+
+
+def test_ffmpeg_fallback_without_audio_and_with_a_corrupt_file(monkeypatch, tmp_path):
+
+    import app.extractors.video_extract as video
+
+    monkeypatch.setattr(video, "extract_audio_text", lambda path: pytest.fail("nothing to transcribe"))
+
+    silent = tmp_path / "silent.mkv"
+    _make_video(silent, with_audio=False)
+    assert video._via_wav(str(silent)) == ""
+
+    corrupt = tmp_path / "corrupt.mkv"
+    corrupt.write_bytes(b"not a video" * 100)
+    with pytest.raises(RuntimeError, match="could not be read"):
+        video._via_wav(str(corrupt))
 
 
 def test_batched_whisper_is_opt_in(monkeypatch):

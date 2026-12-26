@@ -133,13 +133,10 @@ def media_minutes(path: Path) -> float:
             fps, frames = cap.get(cv2.CAP_PROP_FPS), cap.get(cv2.CAP_PROP_FRAME_COUNT)
             cap.release()
             return frames / fps / 60 if fps else 0.0
-        from moviepy import AudioFileClip
+        import av
 
-        clip = AudioFileClip(str(path))
-        try:
-            return clip.duration / 60
-        finally:
-            clip.close()
+        with av.open(str(path)) as container:
+            return (container.duration or 0) / av.time_base / 60
     except Exception:
         return 0.0
 
