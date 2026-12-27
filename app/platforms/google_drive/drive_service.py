@@ -21,7 +21,7 @@ from app.database.platform_connection_service import (
 from app.platforms import http
 from app.platforms.errors import PlatformPreconditionError
 
-logger = logging.getLogger("cogniseek.google_drive")
+logger = logging.getLogger("retrion.google_drive")
 
 DRIVE_SCOPE = "https://www.googleapis.com/auth/drive.readonly"
 

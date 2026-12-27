@@ -24,7 +24,7 @@ from collections.abc import Iterator
 from contextlib import contextmanager
 from contextvars import ContextVar
 
-logger = logging.getLogger("cogniseek.timing")
+logger = logging.getLogger("retrion.timing")
 
 # Stages, in pipeline order (the Indexing Center shows them in this order).
 STAGES = (

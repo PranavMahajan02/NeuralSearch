@@ -6,7 +6,7 @@ services:
     build:
       args:
         TORCH_VARIANT: cu128
-    image: cogniseek-backend:cu128
+    image: retrion-backend:cu128
     deploy:
       resources:
         reservations:

@@ -1,11 +1,11 @@
 # Operations
 
-Deploying, upgrading, backing up, rotating keys, observing and troubleshooting CogniSeek.
+Deploying, upgrading, backing up, rotating keys, observing and troubleshooting Retrion.
 
 ## Deploy (Docker)
 
 ```bash
-git clone https://github.com/PranavMahajan02/NeuralSearch.git cogniseek && cd cogniseek
+git clone https://github.com/PranavMahajan02/NeuralSearch.git retrion && cd retrion
 cp .env.example .env
 python scripts/generate_secrets.py          # fills every REQUIRED secret; prints key names only
 docker compose up -d --build                # first start downloads ~2 GB of models
@@ -63,7 +63,7 @@ docker compose up -d
 ```
 
 **Schedule:** daily backups via cron, e.g.
-`30 3 * * * cd /opt/cogniseek && docker compose run --rm backup >> backups/backup.log 2>&1`
+`30 3 * * * cd /opt/retrion && docker compose run --rm backup >> backups/backup.log 2>&1`
 (or Windows Task Scheduler with the same command). Copy the archives off the machine, and keep
 `BACKUP_ENCRYPTION_KEY` in a password manager: without it the backups cannot be restored.
 
@@ -146,7 +146,7 @@ callback URL must match the provider console exactly: scheme, host, port and pat
 
 **"Google Drive: Please allow 'See and download your Google Drive files'".** Google's consent
 screen has a checkbox per permission. If the Drive box is not ticked, the app receives a token
-without `drive.readonly`. CogniSeek checks the scopes Google actually granted, revokes that token
+without `drive.readonly`. Retrion checks the scopes Google actually granted, revokes that token
 and stores nothing. Connect again and tick the Drive checkbox.
 
 **Logged out after the OAuth return, or "logged in" in one tab but not another.** The login token

@@ -100,7 +100,7 @@ export function ConnectStep({ state, onNext, onSkip, skipping }: Props) {
       icon={Sparkles}
       tone="blue"
       title="Connect Your Platforms"
-      intro="Choose the platforms CogniSeek should index. You can search across all of them at once, and connect more later from the Platforms page."
+      intro="Choose the platforms Retrion should index. You can search across all of them at once, and connect more later from the Platforms page."
       onSkip={onSkip}
       skipping={skipping}
     >

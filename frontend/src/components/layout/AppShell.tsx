@@ -164,7 +164,7 @@ export function AppShell() {
   const [collapsed, setCollapsed] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const location = useLocation();
-  const title = TITLES[location.pathname] ?? "CogniSeek";
+  const title = TITLES[location.pathname] ?? "Retrion";
 
   return (
     <div className="flex min-h-screen w-full bg-slate-50 transition-colors duration-200 dark:bg-[#070b13]">
@@ -186,7 +186,7 @@ export function AppShell() {
               <div className="flex items-center gap-2">
                 <LogoTile />
                 <span className="font-display text-base font-bold leading-none tracking-tight text-slate-800 dark:text-slate-100">
-                  CogniSeek
+                  Retrion
                 </span>
               </div>
             )}

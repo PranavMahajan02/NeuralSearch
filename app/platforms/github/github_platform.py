@@ -11,7 +11,7 @@ from app.platforms.errors import PlatformPreconditionError
 from app.platforms.github.github_service import GitHubClient, TreeEntry
 from app.platforms.sync import RemoteFile, sync_remote
 
-logger = logging.getLogger("cogniseek.github")
+logger = logging.getLogger("retrion.github")
 
 
 # Vendored / generated paths are never indexed (and drop out of the index).

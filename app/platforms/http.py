@@ -24,7 +24,7 @@ import requests
 
 from app.platforms.errors import PlatformPreconditionError
 
-logger = logging.getLogger("cogniseek.http")
+logger = logging.getLogger("retrion.http")
 
 MAX_TRIES = 5
 BASE_DELAY = 1.0

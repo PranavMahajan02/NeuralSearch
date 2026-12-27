@@ -130,7 +130,7 @@ def change_password(
 
 @router.get("/export")
 def export_data(current_user=Depends(get_current_user), db: Session = Depends(get_db)):
-    """Everything CogniSeek stores about you as JSON: profile, connections (account
+    """Everything Retrion stores about you as JSON: profile, connections (account
     names only, never tokens), folders, jobs and the file ledger. No vectors or contents."""
 
     from fastapi.responses import JSONResponse
@@ -139,7 +139,7 @@ def export_data(current_user=Depends(get_current_user), db: Session = Depends(ge
 
     return JSONResponse(
         export_account(db, uuid.UUID(str(current_user["id"]))),
-        headers={"Content-Disposition": 'attachment; filename="cogniseek-export.json"'},
+        headers={"Content-Disposition": 'attachment; filename="retrion-export.json"'},
     )
 
 

@@ -78,7 +78,7 @@ def decrypt_stream(source, target, key: str) -> None:
 
     fernet = _fernet(key)
     if source.read(len(MAGIC)) != MAGIC:
-        raise ValueError("not a CogniSeek backup (bad header)")
+        raise ValueError("not a Retrion backup (bad header)")
 
     expected = 0
     while True:

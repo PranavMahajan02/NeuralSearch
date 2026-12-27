@@ -26,7 +26,7 @@ function Stat({
   );
 }
 
-/** The dark "CogniSeek Indexing Stats" panel: real numbers from /dashboard/stats. */
+/** The dark "Retrion Indexing Stats" panel: real numbers from /dashboard/stats. */
 export function IndexingStatsPanel({
   stats,
   connected,
@@ -44,7 +44,7 @@ export function IndexingStatsPanel({
       className="rounded-2xl border border-slate-800 bg-slate-900 p-5 text-white shadow-lg"
     >
       <h2 id="ix-stats" className="mb-4 font-mono text-xs font-bold uppercase tracking-widest text-slate-400">
-        CogniSeek Indexing Stats
+        Retrion Indexing Stats
       </h2>
       <dl className="grid grid-cols-2 gap-x-4 gap-y-4">
         <Stat label="Connected Portals" value={`${connected} / ${supported}`} />

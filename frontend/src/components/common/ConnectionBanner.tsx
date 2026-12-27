@@ -36,7 +36,7 @@ export function ConnectionBanner() {
   const message = !online
     ? "You are offline. Search and indexing need a network connection."
     : health.isError
-      ? "The CogniSeek server is not reachable. Retrying…"
+      ? "The Retrion server is not reachable. Retrying…"
       : null;
 
   if (!message) return null;

@@ -26,7 +26,7 @@ from app.platforms.indexing import EXCLUDED_REASON, is_excluded, process_files, 
 from app.services import index_store
 from app.services.index_store import FileMeta
 
-logger = logging.getLogger("cogniseek.sync")
+logger = logging.getLogger("retrion.sync")
 
 
 @dataclass

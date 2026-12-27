@@ -8,7 +8,7 @@ from fastapi.responses import JSONResponse
 from slowapi.errors import RateLimitExceeded
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
-logger = logging.getLogger("cogniseek.errors")
+logger = logging.getLogger("retrion.errors")
 
 
 STATUS_CODES = {

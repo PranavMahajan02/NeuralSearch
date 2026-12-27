@@ -2,7 +2,7 @@
 # Container entrypoint: migrate, then serve.
 set -eu
 
-echo "cogniseek: applying database migrations"
+echo "retrion: applying database migrations"
 alembic upgrade head
 
 # WORKERS defaults to 1 on purpose: the indexing worker runs inside the API

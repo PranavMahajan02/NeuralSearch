@@ -84,7 +84,7 @@ def _capture(log_format):
     stream = io.StringIO()
     handler = build_handler(log_format)
     handler.setStream(stream)
-    logger = logging.getLogger("cogniseek.test-redaction")
+    logger = logging.getLogger("retrion.test-redaction")
     logger.handlers[:] = [handler]
     logger.propagate = False
     return logger, stream

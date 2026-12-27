@@ -100,7 +100,7 @@ export function LoginPage() {
           <LoginLogo />
         </div>
         <h1 className="mb-2 font-display text-4xl font-bold tracking-tight text-slate-800 dark:text-white">
-          CogniSeek
+          Retrion
         </h1>
         <p className="mb-6 text-xs text-slate-500 dark:text-slate-400">
           One search across your local files, Google Drive and GitHub.

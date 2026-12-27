@@ -1,4 +1,4 @@
-# CogniSeek - production deployment.
+# Retrion - production deployment.
 #
 #   cp .env.example .env && python scripts/generate_secrets.py   # fills the REQUIRED secrets
 #   docker compose up -d --build
@@ -12,7 +12,7 @@
 #   edge   : caddy's published ports
 # GPU: docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d --build
 # Dev-only host ports for the data services: docker-compose.override.example.yml.
-name: cogniseek
+name: retrion
 
 x-restart: &restart
   restart: unless-stopped
@@ -85,7 +85,7 @@ services:
       dockerfile: backend/Dockerfile
       args:
         TORCH_VARIANT: ${TORCH_VARIANT:-cpu}
-    image: cogniseek-backend:${TORCH_VARIANT:-cpu}
+    image: retrion-backend:${TORCH_VARIANT:-cpu}
     pull_policy: build
     env_file: .env
     environment:
@@ -126,7 +126,7 @@ services:
     build:
       context: .
       dockerfile: deploy/caddy/Dockerfile
-    image: cogniseek-caddy
+    image: retrion-caddy
     pull_policy: build
     environment:
       DOMAIN: ${DOMAIN:-localhost}
@@ -149,7 +149,7 @@ services:
     build:
       context: .
       dockerfile: deploy/backup/Dockerfile
-    image: cogniseek-backup
+    image: retrion-backup
     pull_policy: build
     environment:
       BACKUP_DATABASE_URL: postgresql://postgres:${POSTGRES_SUPERUSER_PASSWORD}@postgres:5432/${POSTGRES_DB:-cogniseek}

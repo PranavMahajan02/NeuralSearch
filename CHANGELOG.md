@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- The project is now called **Retrion** (formerly CogniSeek). Internal identifiers keep the old name so existing
+  installations keep working: the database name, the `cogniseek_v2` collection prefix, `COGNISEEK_*` settings,
+  metric names, browser storage keys and the backup format.
+- The Docker Compose project and images are named `retrion`. An existing Docker deployment must keep its volumes by
+  running with `COMPOSE_PROJECT_NAME=cogniseek`.
+
 ### Security
 - Pillow 13.0.0 (from 11.3.0); removed from the audit allowlist.
 - moviepy removed: the fallback for videos PyAV cannot read calls ffmpeg directly, local files only.

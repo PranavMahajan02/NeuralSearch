@@ -24,7 +24,7 @@ from app.scheduler.context import JobContext
 from app.scheduler.errors import sanitize_error
 from app.scheduler.jobs import claim_next_job, finalize_job
 
-logger = logging.getLogger("cogniseek.worker")
+logger = logging.getLogger("retrion.worker")
 
 POLL_INTERVAL_SECONDS = 5.0
 

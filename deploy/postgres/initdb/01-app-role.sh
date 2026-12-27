@@ -24,4 +24,4 @@ CREATE EXTENSION IF NOT EXISTS pgcrypto;
 CREATE EXTENSION IF NOT EXISTS pg_trgm;
 SQL
 
-echo "cogniseek: created role and database (non-superuser) with pgcrypto and pg_trgm"
+echo "retrion: created role and database (non-superuser) with pgcrypto and pg_trgm"

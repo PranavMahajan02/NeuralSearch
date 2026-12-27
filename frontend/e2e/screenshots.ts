@@ -16,7 +16,7 @@ const API = process.env.SHOT_API_URL || "http://127.0.0.1:8000";
 const FOLDER = process.env.SHOT_FOLDER;
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const OUT = join(REPO, "docs", "screenshots");
-const email = `e2e-demo-${randomBytes(3).toString("hex")}@cogniseek.dev`;
+const email = `e2e-demo-${randomBytes(3).toString("hex")}@example.com`;
 const password = `Demo-${randomBytes(9).toString("base64url")}7`;
 
 /** Clean up through the real DELETE /auth/account flow. */

@@ -10,7 +10,7 @@ from app.search.normalize import normalize_text, query_terms
 from app.search.ranking import frame_z, possible_visual_matches, score_candidates
 from app.search.retrieval import retrieve
 
-logger = logging.getLogger("cogniseek.search")
+logger = logging.getLogger("retrion.search")
 
 
 def _display_path(candidate) -> str:

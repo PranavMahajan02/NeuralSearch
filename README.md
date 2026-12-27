@@ -1,4 +1,4 @@
-# CogniSeek
+# Retrion
 
 [![Backend](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/backend.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/backend.yml)
 [![Frontend](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/frontend.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/frontend.yml)
@@ -8,13 +8,16 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **One search box for everything you own: your laptop's folders, Google Drive and GitHub.**
-CogniSeek indexes documents, code, images, audio and video, and lets you search them in plain
+Retrion indexes documents, code, images, audio and video, and lets you search them in plain
 language: *"java notes"*, *"polar bear cubs"*, *"invoice from september"*. It finds files by what
 they **contain and show**, not only by their names. It combines MiniLM text embeddings, CLIP
 image/frame embeddings, Whisper transcripts and OCR with classic file-name matching. Every
 threshold is calibrated against a labelled evaluation set, so nonsense queries return nothing.
 It is multi-user and self-hosted: each user only ever sees their own files, and OAuth tokens are
 encrypted at rest.
+
+> Formerly **CogniSeek**. Some internal names (database, collections, `COGNISEEK_*` settings) keep the old
+> prefix so that existing installations keep working.
 
 ## Features
 
@@ -80,7 +83,7 @@ Details, sequence diagrams and the data model: [docs/ARCHITECTURE.md](docs/ARCHI
 ## Quick start (Docker)
 
 ```bash
-git clone https://github.com/PranavMahajan02/NeuralSearch.git cogniseek && cd cogniseek
+git clone https://github.com/PranavMahajan02/NeuralSearch.git retrion && cd retrion
 cp .env.example .env
 python scripts/generate_secrets.py        # fills every REQUIRED secret; prints key names only
 docker compose up -d --build              # first start downloads the AI models (~2 GB)
@@ -121,7 +124,7 @@ cd frontend; npm install; npm run dev                 # http://127.0.0.1:3000 (f
   Missing JWT/Fernet keys are generated per run, with a warning.
 - **Schema changes:** `venv\Scripts\python -m alembic revision --autogenerate -m "<what>"`, review
   the file, then `upgrade head`. `alembic check` must report no pending operations (CI enforces it).
-- **Note:** `docker compose up` without `-f` starts the production stack (project `cogniseek`),
+- **Note:** `docker compose up` without `-f` starts the production stack (project `retrion`),
   not the development containers.
 
 ## Configuration
@@ -148,7 +151,7 @@ back to the backend callback, which then returns you to the frontend.
 3. Enable the **Google Drive API**. On the consent screen add the scopes `drive.readonly`, `openid`
    and `userinfo.email`, and add yourself as a test user while the app is in testing.
 4. Save the client JSON as `credentials/client_secret.json` (it starts with `{"web": ...}`).
-5. When connecting, **tick the Drive checkbox** on Google's consent screen. CogniSeek checks the
+5. When connecting, **tick the Drive checkbox** on Google's consent screen. Retrion checks the
    scopes actually granted and refuses a token without Drive access.
 
 **GitHub:**
@@ -264,7 +267,7 @@ Recommended **branch protection for `main`** (GitHub → Settings → Branches �
 
 | Document | What it covers |
 |---|---|
-| [docs/PROJECT_GUIDE.md](docs/PROJECT_GUIDE.md) ([PDF](docs/CogniSeek_Project_Guide.pdf)) | A narrative tour of the whole system |
+| [docs/PROJECT_GUIDE.md](docs/PROJECT_GUIDE.md) ([PDF](docs/Retrion_Project_Guide.pdf)) | A narrative tour of the whole system |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Components, sequence diagrams, data model, design decisions |
 | [docs/SECURITY.md](docs/SECURITY.md) | Threat model, controls, known gaps, key rotation, disclosure |
 | [docs/EVALUATION.md](docs/EVALUATION.md) | Search quality: method, numbers, calibration, history |

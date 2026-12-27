@@ -21,7 +21,7 @@ from app.platforms.google_drive.google_drive_credentials import (
 from app.platforms.oauth_state import InvalidOAuthState, consume_oauth_state_row, create_oauth_state
 from app.services.index_store import purge_platform
 
-logger = logging.getLogger("cogniseek.google_drive")
+logger = logging.getLogger("retrion.google_drive")
 
 
 router = APIRouter(prefix="/platforms/google-drive", tags=["Google Drive"])

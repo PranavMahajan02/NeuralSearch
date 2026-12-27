@@ -1,4 +1,4 @@
-# CogniSeek AI: The Complete Project Guide
+# Retrion AI: The Complete Project Guide
 
 A personal study guide: how every part works, how the parts connect, and why each was built that way.
 Written so you can explain the project to anyone, from an HR screener to a senior engineer.
@@ -7,8 +7,8 @@ Written so you can explain the project to anyone, from an HR screener to a senio
 
 ## Part 1: The 30-second explanation (for HR / non-technical people)
 
-> "CogniSeek is a search engine for **your own files**. People keep files in many places: their laptop, Google Drive, GitHub. They
-> forget names and locations. CogniSeek connects to all of them, reads and *understands* the files (documents, code, images, audio,
+> "Retrion is a search engine for **your own files**. People keep files in many places: their laptop, Google Drive, GitHub. They
+> forget names and locations. Retrion connects to all of them, reads and *understands* the files (documents, code, images, audio,
 > video) using AI, and lets you search in plain English, like *'find my Java notes'* or *'video with polar bear cubs'*. It finds
 > files by **meaning**, not just by exact filename. It is multi-user and secure: each person only ever sees their own files, and
 > their cloud passwords/tokens are encrypted."

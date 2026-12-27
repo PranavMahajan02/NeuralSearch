@@ -1,6 +1,6 @@
 # Security
 
-How CogniSeek protects its users' data: what we protect, from whom, the controls, the known gaps
+How Retrion protects its users' data: what we protect, from whom, the controls, the known gaps
 and the operational procedures. It covers the Docker deployment (`docker-compose.yml`); the
 development setup is in the README. Vulnerability reports: see [Responsible disclosure](#responsible-disclosure).
 

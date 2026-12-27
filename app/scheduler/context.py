@@ -18,7 +18,7 @@ from app.database.db import SessionLocal
 from app.database.models import IndexingJob, IndexingJobError
 from app.scheduler.errors import sanitize_error
 
-logger = logging.getLogger("cogniseek.jobs")
+logger = logging.getLogger("retrion.jobs")
 
 MAX_STORED_ERRORS = 200
 

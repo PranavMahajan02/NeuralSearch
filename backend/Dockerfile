@@ -1,4 +1,4 @@
-# CogniSeek API image. Build context: the repository root.
+# Retrion API image. Build context: the repository root.
 #   docker build -f backend/Dockerfile .                         (CPU torch, default)
 #   docker build -f backend/Dockerfile --build-arg TORCH_VARIANT=cu128 .   (NVIDIA GPU)
 # Multi-stage: compilers and pip caches stay in the builder; the runtime image

@@ -36,7 +36,7 @@ from app.vectorstore.schema import ensure_collections
 configure_logging(settings.log_format, settings.LOG_LEVEL)
 
 
-logger = logging.getLogger("cogniseek")
+logger = logging.getLogger("retrion")
 
 
 def preload_models():
@@ -99,7 +99,7 @@ async def lifespan(_app: FastAPI):
 DOCS_ENABLED = not settings.is_production
 
 app = FastAPI(
-    title="CogniSeek API",
+    title="Retrion API",
     description="Unified Semantic Search Backend",
     version="1.0.0",
     docs_url="/docs" if DOCS_ENABLED else None,
@@ -161,4 +161,4 @@ if settings.ENV == "development":
 @app.get("/")
 def home():
 
-    return {"message": "CogniSeek Backend Running"}
+    return {"message": "Retrion Backend Running"}

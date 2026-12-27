@@ -20,7 +20,7 @@ import tempfile
 from app.core.config import settings
 from app.core.timing import span
 
-logger = logging.getLogger("cogniseek.extractors.pdf")
+logger = logging.getLogger("retrion.extractors.pdf")
 
 MIN_ALNUM = 30
 IMAGE_COVERAGE_OCR = 0.40
