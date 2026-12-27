@@ -249,7 +249,7 @@ Search: p50 about 0.2 s warm over the eval queries ([docs/FINAL_QA.md](docs/FINA
 - **More connectors:** Notion, Slack, OneDrive / SharePoint.
 - **Encryption at rest** for indexed text (beyond disk encryption).
 - **Separate indexing worker processes** and a GPU pool; Qdrant sharding by user.
-- **PaddleOCR 3 / Pillow 12 upgrades** to clear the allowlisted dependency advisories.
+- **PaddleOCR 3 upgrade** to help clear the allowlisted dependency advisories.
 
 ## Repository settings (for the maintainer)
 

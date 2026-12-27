@@ -193,7 +193,6 @@ the search-eval guardrail and the indexing benchmark pass.
 | Package | Why it is not upgraded yet | Exposure |
 |---|---|---|
 | `transformers` 4.49.0 | Fixes are in 4.50–5.x. Upgrading changes model loading/preprocessing and must be re-validated against the calibrated search gates. | Models load only from pinned Hugging Face repos at startup; no user-supplied model files, no `trust_remote_code`. |
-| `pillow` 11.3.0 | `moviepy` 2.2.1 requires `pillow<12`; the fixes are in 12.x. | Decoding of user images. Plan: replace moviepy (only the fallback for video audio) with direct ffmpeg calls, then upgrade. |
 | `opencv-python(-contrib)` 4.6.0.66 | `paddleocr` 2.7.3 requires `<=4.6.0.66`. | Decoding of user images/video. |
 | `paddlepaddle` 2.6.2 | The fix is in 3.0, which needs the PaddleOCR 3 migration. | OCR of user images/PDF pages. |
 | `python-jose` 3.5.0 / `ecdsa` 0.19.2 | No fixed release. The advisories concern ECDSA; we only use HS256. | Not reachable. Plan: switch to PyJWT. |
