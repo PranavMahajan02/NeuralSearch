@@ -12,7 +12,7 @@ import { expect, test, type Page } from "@playwright/test";
 
 const API = process.env.E2E_API_URL || "http://127.0.0.1:8000";
 const id = randomBytes(4).toString("hex");
-const email = `e2e-${id}@cogniseek.dev`;
+const email = `e2e-${id}@example.com`;
 const password = `E2e-${randomBytes(9).toString("base64url")}7`;
 const marker = `zephyrquartz${id}`; // a word that exists only in this test's files
 
@@ -29,7 +29,7 @@ function backendPath(hostPath: string): string {
 
 test.beforeAll(async ({ request }) => {
   // The folder must be inside the backend's ALLOWED_LOCAL_ROOTS (default: the home directory).
-  folder = mkdtempSync(join(process.env.E2E_FILES_ROOT || tmpdir(), "cogniseek-e2e-"));
+  folder = mkdtempSync(join(process.env.E2E_FILES_ROOT || tmpdir(), "retrion-e2e-"));
   writeFileSync(
     join(folder, "e2e-field-notes.txt"),
     `Field notes. The ${marker} sample was found near the river.\n`,
@@ -105,7 +105,7 @@ test("new user: onboarding, priority = local, dashboard banner, search, download
   await expectNoSeriousA11yViolations(page);
   await page.getByLabel(/Add a folder/).fill(backendPath(folder));
   await page.getByRole("button", { name: "Add folder" }).click();
-  await expect(page.getByRole("list", { name: "Registered folders" })).toContainText("cogniseek-e2e-");
+  await expect(page.getByRole("list", { name: "Registered folders" })).toContainText("retrion-e2e-");
   await page.getByRole("button", { name: /Continue to Priority Indexing/ }).click();
 
   // Step 2: local storage is the priority platform.

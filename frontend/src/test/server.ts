@@ -139,14 +139,14 @@ export const handlers = [
   http.get(api("/auth/export"), () =>
     HttpResponse.json(
       {
-        format: "cogniseek-export-v1",
+        format: "retrion-export-v1",
         profile: USER,
         connections: [],
         local_folders: [],
         jobs: [],
         files: [],
       },
-      { headers: { "Content-Disposition": 'attachment; filename="cogniseek-export.json"' } },
+      { headers: { "Content-Disposition": 'attachment; filename="retrion-export.json"' } },
     ),
   ),
   http.delete(api("/auth/account"), () =>

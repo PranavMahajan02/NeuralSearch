@@ -14,7 +14,7 @@ import tempfile
 from app.core.timing import span
 from app.extractors.audio_extract import extract_audio_text
 
-logger = logging.getLogger("cogniseek.extractors.video")
+logger = logging.getLogger("retrion.extractors.video")
 
 FFMPEG_TIMEOUT_S = 1800
 NO_AUDIO = "does not contain any stream"

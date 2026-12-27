@@ -22,7 +22,7 @@ from app.database.platform_connection_service import disconnect_platform
 from app.platforms import http
 from app.platforms.errors import PlatformPreconditionError
 
-logger = logging.getLogger("cogniseek.github")
+logger = logging.getLogger("retrion.github")
 
 API = "https://api.github.com"
 

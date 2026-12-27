@@ -6,7 +6,7 @@ import os
 from app.ai.model_manager import model_manager
 from app.core.timing import span, waiting_for
 
-logger = logging.getLogger("cogniseek.extractors.audio")
+logger = logging.getLogger("retrion.extractors.audio")
 
 
 def extract_audio_text(audio_path: str) -> str:

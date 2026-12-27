@@ -52,7 +52,7 @@ function ExportSection() {
     setBusy(true);
     try {
       const { blob, filename } = await api.exportMyData();
-      saveBlob(blob, filename || "cogniseek-export.json");
+      saveBlob(blob, filename || "retrion-export.json");
       notify("Your data export is downloading.", "success");
     } catch (error) {
       notify(message(error, "Could not export your data."), "error");

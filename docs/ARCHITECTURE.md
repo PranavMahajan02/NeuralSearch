@@ -1,6 +1,6 @@
 # Architecture
 
-CogniSeek indexes a user's files from local folders, Google Drive and GitHub, and lets the user
+Retrion indexes a user's files from local folders, Google Drive and GitHub, and lets the user
 search across all of them by meaning (text, code, images, audio, video). This document describes
 the components, the main request flows, the data model and the design decisions. For a gentler,
 narrative tour see [PROJECT_GUIDE.md](PROJECT_GUIDE.md).

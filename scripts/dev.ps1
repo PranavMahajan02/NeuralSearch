@@ -1,4 +1,4 @@
-# CogniSeek developer commands.
+# Retrion developer commands.
 # Usage: .\scripts\dev.ps1 <command>
 #   infra-up       docker compose up -d (postgres + qdrant)
 #   run-backend    uvicorn app.main:app --reload on 127.0.0.1:8000

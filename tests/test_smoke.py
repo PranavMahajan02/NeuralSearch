@@ -6,7 +6,7 @@ from app.core.config import Settings
 @pytest.mark.slow
 def test_app_imports(app):
 
-    assert app.title == "CogniSeek API"
+    assert app.title == "Retrion API"
 
 
 @pytest.mark.slow
@@ -15,7 +15,7 @@ def test_root_returns_200(client):
     response = client.get("/")
 
     assert response.status_code == 200
-    assert response.json() == {"message": "CogniSeek Backend Running"}
+    assert response.json() == {"message": "Retrion Backend Running"}
 
 
 def test_settings_load_from_env(monkeypatch):

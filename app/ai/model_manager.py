@@ -12,7 +12,7 @@ import os
 import sys
 import threading
 
-logger = logging.getLogger("cogniseek.models")
+logger = logging.getLogger("retrion.models")
 
 
 class ModelManager:

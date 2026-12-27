@@ -1,4 +1,4 @@
-"""Render docs/PROJECT_GUIDE.md to docs/CogniSeek_Project_Guide.pdf.
+"""Render docs/PROJECT_GUIDE.md to docs/Retrion_Project_Guide.pdf.
 
     pip install markdown            # once (a docs-only tool, not an app dependency)
     python scripts/build_guide_pdf.py [--browser "C:/Program Files/Google/Chrome/Application/chrome.exe"]
@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "docs" / "PROJECT_GUIDE.md"
-TARGET = ROOT / "docs" / "CogniSeek_Project_Guide.pdf"
+TARGET = ROOT / "docs" / "Retrion_Project_Guide.pdf"
 
 CANDIDATES = [
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
@@ -88,7 +88,7 @@ def main() -> int:
     body = markdown.markdown(
         separate_lists(SOURCE.read_text(encoding="utf-8")), extensions=["tables", "fenced_code", "sane_lists"]
     )
-    html = f'<!doctype html><html><head><meta charset="utf-8"><title>CogniSeek AI: Project Guide</title><style>{CSS}</style></head><body>{body}</body></html>'
+    html = f'<!doctype html><html><head><meta charset="utf-8"><title>Retrion AI: Project Guide</title><style>{CSS}</style></head><body>{body}</body></html>'
 
     with tempfile.TemporaryDirectory() as tmp:
         page = Path(tmp) / "guide.html"

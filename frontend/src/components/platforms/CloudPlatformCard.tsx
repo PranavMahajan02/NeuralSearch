@@ -148,7 +148,7 @@ export function CloudPlatformCard({
           }
         >
           <p>
-            CogniSeek revokes its access to your {label} account. Files already indexed stay searchable unless
+            Retrion revokes its access to your {label} account. Files already indexed stay searchable unless
             you remove them.
           </p>
         </ConfirmDialog>

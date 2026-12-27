@@ -40,7 +40,7 @@ export type User = Schemas["UserResponse"];
 export type TokenResponse = Schemas["TokenResponse"];
 export type RegisterRequest = Schemas["RegisterRequest"];
 
-/** The platforms CogniSeek supports, in display order. */
+/** The platforms Retrion supports, in display order. */
 export const PLATFORMS: readonly PlatformName[] = ["local", "google_drive", "github"];
 
 export const ACTIVE_JOB_STATUSES: readonly JobStatus[] = ["queued", "running"];

@@ -17,7 +17,7 @@
 ## 1. The pitch (30 s)
 
 "My files live on my laptop, in Google Drive and on GitHub, and each search only matches names.
-CogniSeek indexes all three and finds files by what they contain, say and show."
+Retrion indexes all three and finds files by what they contain, say and show."
 
 ## 2. Sign in and onboarding (45 s)
 

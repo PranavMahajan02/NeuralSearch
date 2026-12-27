@@ -29,7 +29,7 @@ from app.vectorstore.config import all_collections, collection_for_type
 from app.vectorstore.query import user_filter
 from app.vectorstore.schema import point_id
 
-logger = logging.getLogger("cogniseek.index_store")
+logger = logging.getLogger("retrion.index_store")
 
 
 @dataclass

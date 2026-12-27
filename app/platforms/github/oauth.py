@@ -21,7 +21,7 @@ from app.platforms.oauth_state import (
     create_oauth_state as _create_state,
 )
 
-logger = logging.getLogger("cogniseek.github")
+logger = logging.getLogger("retrion.github")
 
 GITHUB_CONFIG = settings.GITHUB_OAUTH_CONFIG_PATH
 

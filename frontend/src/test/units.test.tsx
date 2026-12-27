@@ -167,7 +167,7 @@ describe("resilience", () => {
     server.use(http.get(api("/search/health"), () => HttpResponse.error()));
     renderApp({ route: "/search" });
 
-    expect(await screen.findByText("The CogniSeek server is not reachable. Retrying…")).toBeInTheDocument();
+    expect(await screen.findByText("The Retrion server is not reachable. Retrying…")).toBeInTheDocument();
 
     act(() => {
       Object.defineProperty(navigator, "onLine", { configurable: true, value: false });
@@ -182,7 +182,7 @@ describe("resilience", () => {
     });
     // Going online refetches the (still failing) health check: let that request
     // settle before the test ends, or its network error outlives the test.
-    expect(await screen.findByText("The CogniSeek server is not reachable. Retrying…")).toBeInTheDocument();
+    expect(await screen.findByText("The Retrion server is not reachable. Retrying…")).toBeInTheDocument();
   });
 
   it("toggles the theme", async () => {

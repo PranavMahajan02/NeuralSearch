@@ -1,4 +1,4 @@
-# CogniSeek public entry point (the only container with published ports).
+# Retrion public entry point (the only container with published ports).
 #
 #   DOMAIN unset / "localhost"  -> HTTPS with Caddy's internal CA (TLS=internal)
 #   DOMAIN=search.example.com   -> Let's Encrypt: set TLS to your e-mail address

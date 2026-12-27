@@ -20,7 +20,7 @@ from app.vectorstore.client import get_client
 from app.vectorstore.config import collection_for_type
 from app.vectorstore.query import user_filter
 
-logger = logging.getLogger("cogniseek.search.retrieval")
+logger = logging.getLogger("retrion.search.retrieval")
 
 # point type -> (vector space, Qdrant limit)
 VECTOR_SOURCES = {

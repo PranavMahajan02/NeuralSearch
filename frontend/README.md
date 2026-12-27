@@ -1,4 +1,4 @@
-# CogniSeek frontend
+# Retrion frontend
 
 React 19 + TypeScript + Vite + Tailwind. See the main [README](../README.md#frontend) for commands,
 tests and the end-to-end smoke test.

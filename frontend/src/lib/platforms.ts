@@ -8,7 +8,7 @@ export const PLATFORM_LABEL: Record<string, string> = {
   github: "GitHub",
 };
 
-// Original CogniSeek platform marks.
+// Original Retrion platform marks.
 export const PLATFORM_ICON: Record<string, LucideIcon> = {
   local: Database,
   google_drive: HardDrive,

@@ -15,7 +15,7 @@ from app.platforms.google_drive.drive_service import (
 )
 from app.platforms.sync import RemoteFile, sync_remote
 
-logger = logging.getLogger("cogniseek.google_drive")
+logger = logging.getLogger("retrion.google_drive")
 
 
 def local_extension(file: dict) -> str | None:

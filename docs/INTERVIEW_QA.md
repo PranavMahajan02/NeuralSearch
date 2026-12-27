@@ -1,4 +1,4 @@
-# Interview preparation: CogniSeek
+# Interview preparation: Retrion
 
 Questions an interviewer is likely to ask about this project, with answers grounded in the code
 and the measured numbers. The numbers come from [EVALUATION.md](EVALUATION.md),
@@ -6,7 +6,7 @@ and the measured numbers. The numbers come from [EVALUATION.md](EVALUATION.md),
 
 ## 1. The elevator pitch
 
-**Q1. What is CogniSeek, in one minute?**
+**Q1. What is Retrion, in one minute?**
 A self-hosted, multi-user search engine over your own files: local folders, Google Drive and
 GitHub. It indexes documents, code, images, audio and video, and lets you search by meaning
 ("polar bear cubs") as well as by name. Under the hood: FastAPI, Postgres, Qdrant and Redis behind

@@ -47,6 +47,6 @@ jobs:
           context: .
           file: ${{ matrix.dockerfile }}
           push: false
-          tags: cogniseek-${{ matrix.image }}:ci
+          tags: retrion-${{ matrix.image }}:ci
           cache-from: type=gha,scope=${{ matrix.image }}
           cache-to: type=gha,mode=max,scope=${{ matrix.image }}

@@ -24,7 +24,7 @@ from app.platforms.github.oauth import (
 )
 from app.services.index_store import purge_platform
 
-logger = logging.getLogger("cogniseek.github")
+logger = logging.getLogger("retrion.github")
 
 
 router = APIRouter(prefix="/platforms/github", tags=["GitHub"])

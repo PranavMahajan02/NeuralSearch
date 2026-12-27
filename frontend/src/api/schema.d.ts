@@ -480,7 +480,7 @@ export interface paths {
         };
         /**
          * Export Data
-         * @description Everything CogniSeek stores about you as JSON: profile, connections (account
+         * @description Everything Retrion stores about you as JSON: profile, connections (account
          *     names only, never tokens), folders, jobs and the file ledger. No vectors or contents.
          */
         get: operations["export_data_auth_export_get"];

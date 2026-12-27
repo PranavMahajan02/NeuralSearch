@@ -17,7 +17,7 @@ import os
 
 import cv2
 
-logger = logging.getLogger("cogniseek.extractors.frames")
+logger = logging.getLogger("retrion.extractors.frames")
 
 INTERVAL_SECONDS = 5
 

@@ -24,7 +24,7 @@ from app.vectorstore.client import get_client
 from app.vectorstore.config import all_collections
 from app.vectorstore.query import user_filter
 
-logger = logging.getLogger("cogniseek.account")
+logger = logging.getLogger("retrion.account")
 
 
 class JobStillRunning(Exception):
@@ -116,7 +116,7 @@ def delete_account(db: Session, user_id, require_idle: bool = True) -> DeletionR
 
 
 def export_account(db: Session, user_id) -> dict:
-    """Everything CogniSeek stores about the user, without secrets or contents:
+    """Everything Retrion stores about the user, without secrets or contents:
     profile, connections (account names only), folders, jobs, and the file ledger."""
 
     from app.core.clock import iso
@@ -125,7 +125,7 @@ def export_account(db: Session, user_id) -> dict:
     user = db.get(User, user_id)
 
     return {
-        "format": "cogniseek-export-v1",
+        "format": "retrion-export-v1",
         "profile": {
             "id": str(user.id),
             "name": user.full_name,

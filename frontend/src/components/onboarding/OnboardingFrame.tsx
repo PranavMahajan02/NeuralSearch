@@ -22,7 +22,7 @@ const TONE = {
     "bg-amber-50 text-amber-800 border-amber-100 dark:bg-amber-950/40 dark:text-amber-300 dark:border-amber-900/50",
 };
 
-/** The full-page frame shared by the onboarding steps (original CogniSeek onboarding look). */
+/** The full-page frame shared by the onboarding steps (original Retrion onboarding look). */
 export function OnboardingFrame({
   step,
   stepLabel,

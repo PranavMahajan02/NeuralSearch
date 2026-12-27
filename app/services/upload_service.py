@@ -72,4 +72,4 @@ def index_upload_in_background(user_id, file_path):
     try:
         index_local_file(user_id, file_path)
     except Exception:
-        logging.getLogger("cogniseek.upload").exception("Indexing the uploaded file failed")
+        logging.getLogger("retrion.upload").exception("Indexing the uploaded file failed")
