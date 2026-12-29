@@ -1,10 +1,10 @@
 # Retrion
 
-[![Backend](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/backend.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/backend.yml)
-[![Frontend](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/frontend.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/frontend.yml)
-[![Security](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/security.yml)
-[![Docker](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/docker.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/docker.yml)
-[![E2E](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/e2e.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/NeuralSearch/actions/workflows/e2e.yml)
+[![Backend](https://github.com/PranavMahajan02/Retrion/actions/workflows/backend.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/Retrion/actions/workflows/backend.yml)
+[![Frontend](https://github.com/PranavMahajan02/Retrion/actions/workflows/frontend.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/Retrion/actions/workflows/frontend.yml)
+[![Security](https://github.com/PranavMahajan02/Retrion/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/Retrion/actions/workflows/security.yml)
+[![Docker](https://github.com/PranavMahajan02/Retrion/actions/workflows/docker.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/Retrion/actions/workflows/docker.yml)
+[![E2E](https://github.com/PranavMahajan02/Retrion/actions/workflows/e2e.yml/badge.svg?branch=main)](https://github.com/PranavMahajan02/Retrion/actions/workflows/e2e.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **One search box for everything you own: your laptop's folders, Google Drive and GitHub.**
@@ -83,7 +83,7 @@ Details, sequence diagrams and the data model: [docs/ARCHITECTURE.md](docs/ARCHI
 ## Quick start (Docker)
 
 ```bash
-git clone https://github.com/PranavMahajan02/NeuralSearch.git retrion && cd retrion
+git clone https://github.com/PranavMahajan02/Retrion.git retrion && cd retrion
 cp .env.example .env
 python scripts/generate_secrets.py        # fills every REQUIRED secret; prints key names only
 docker compose up -d --build              # first start downloads the AI models (~2 GB)
